@@ -5,7 +5,7 @@ import json
 import datetime
 import time
 
-api_key= "fc58883a77d733c4baad04b12e59967c"
+api_key= "ADD AN API KEY"
 def time_update():
     current_time= datetime.datetime.now().strftime("%H:%M:%S")
     time_label.config(text=current_time)
